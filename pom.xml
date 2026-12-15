@@ -10,7 +10,7 @@
     <repositories>
         <repository>
             <id>papermc</id>
-            <url>https://papermc.io</url>
+            <url>PAPER_REPO_URL</url>
         </repository>
     </repositories>
     <dependencies>
